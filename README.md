@@ -43,7 +43,7 @@
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="36" alt="Docker" title="Docker" />
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="36" alt="AWS" title="AWS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="36" alt="AWS" title="AWS" />
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git" title="Git" />
 </p>
@@ -51,8 +51,8 @@
 <br />
 
 🔭 Building [**tessera**](https://github.com/kohilsharma/tessera): cited, multi-source news intelligence<br />
-🌱 Learning DSA & MLOps<br />
-⚡ Gym and economics. Fun fact: I used to be a certified personal trainer.
+🌱 Learning DSA & system design<br />
+⚡ Gym and geopolitics. Fun fact: I used to be a certified personal trainer.
 
 <br />
 
